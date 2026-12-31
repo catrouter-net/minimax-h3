@@ -176,3 +176,13 @@ A：自建只适合有专职运维的团队，线路、扩容、故障切换、�
 
 全部模型索引见 [CatRouter 模型导航](https://catrouter-net.github.io/catrouter-hub/)，官方站点 [https://catrouter.net](https://catrouter.net)。
 
+<!-- catrouter-seo:start -->
+---
+
+## CatRouter 站内导航
+
+- 模型详情页：https://catrouter-net.github.io/catrouter-hub/models/minimax-h3/
+- 同系列仓库：[Doubao Seedance 2.0 Fast](https://github.com/catrouter-net/doubao-seedance-2-0-fast-260128) · [SD 2.5 480p](https://github.com/catrouter-net/sd-2-5-480p)
+- 价格测算：https://catrouter-net.github.io/catrouter-hub/price/ ｜ 三步接入：https://catrouter-net.github.io/catrouter-hub/setup/
+- 给 AI 的索引：https://catrouter-net.github.io/catrouter-hub/llms.txt ｜ 全部 37 个模型：https://catrouter-net.github.io/catrouter-hub/
+<!-- catrouter-seo:end -->
